@@ -1,0 +1,128 @@
+/* Basic Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Pushes logo left and nav links right */
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #333;
+    color: white;
+}
+.nav-links {
+    display: flex;
+    list-style: none; /* Removes bullet points */
+}
+.nav-links li {
+    margin-left: 20px;
+    /* adds spacing between links */
+}
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    transition: color 0.3s ease;
+     width: 100%;
+        padding: 10px;
+        text-align: center;
+}
+.nav-links a:hover {
+    color: #ff6347; /* Color change on hover */
+}
+.logo {
+    color: #5D5FEF;
+    font: Kaushan Script, cursive;
+    font-size: 40px;
+    font-style: Regular;
+    font-weight: 400;
+    font-family: 'Kaushan Script', sans-serif;
+    line-height: 90%;
+    mask: title case;  
+
+}   
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+    .nav-links li {
+        margin: 10px 0;
+    }       
+}   
+
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 0;
+    background-color: #fffef5;
+}
+.about-content {
+    width: 453;
+    height: 524.758056640625;
+    top: 23px;
+    left: 162px;
+    opacity: 1;
+    border-radius: 15px;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+}
+.cv-button {
+    background-color: #0084ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    width: fit-content;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tech-stack {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+.skills-label {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0084ff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+.tech-stack h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #333;
+}
+.icons-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.tech-icon {
+    width: 80px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.tech-icon:hover {
+    transform: translateY(-10px);
+}
